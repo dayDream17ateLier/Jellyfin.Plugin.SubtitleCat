@@ -1,13 +1,13 @@
 {
     "category":  "Subtitles",
-    "changelog":  "First release.",
+    "changelog":  "Fix plugin info crash on the Plugins page by setting assembly attributes; version bump.",
     "description":  "Searches subtitlecat.com and downloads the matching .srt file into Jellyfin.",
     "guid":  "ABE1E2B7-19E0-4479-BB6C-02AD31E04C3E",
     "name":  "SubtitleCat",
     "overview":  "Subtitle provider for subtitlecat.com.",
-    "owner":  "local",
+    "owner":  "dayDream17ateLier",
     "targetAbi":  "12.4.0.0",
-    "version":  "1.0.1.0",
+    "version":  "1.0.2.0",
     "autoUpdate":  false,
     "assemblies":  [
                        "Jellyfin.Plugin.SubtitleCat.dll"
