@@ -1,0 +1,13 @@
+﻿name: "SubtitleCat"
+guid: "ABE1E2B7-19E0-4479-BB6C-02AD31E04C3E"
+version: 1
+targetAbi: "12.4.0.0"
+framework: "net10.0"
+owner: "dayDream17ateLier"
+overview: "Subtitles from subtitlecat.com"
+description: "Searches and downloads .srt subtitles from https://www.subtitlecat.com. No configuration or API key required."
+category: "Subtitles"
+artifacts:
+  - "Jellyfin.Plugin.SubtitleCat.dll"
+changelog: |-
+  - Initial release: search subtitlecat.com, rank matches, download SRT files
