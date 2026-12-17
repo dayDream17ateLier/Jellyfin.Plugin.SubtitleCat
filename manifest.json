@@ -1,23 +1,20 @@
-{
-    "value":  [
-                  {
-                      "name":  "SubtitleCat",
-                      "guid":  "ABE1E2B7-19E0-4479-BB6C-02AD31E04C3E",
-                      "overview":  "Downloads subtitles from subtitlecat.com",
-                      "description":  "Subtitle provider that searches subtitlecat.com and downloads .srt files. No configuration or API key required.",
-                      "owner":  "dayDream17ateLier",
-                      "category":  "Subtitles",
-                      "versions":  [
-                                       {
-                                           "version":  "1.0.2.0",
-                                           "changelog":  "Fix plugin info crash on the Plugins page; version bump.",
-                                           "targetAbi":  "12.4.0.0",
-                                           "sourceUrl":  "https://raw.githubusercontent.com/dayDream17ateLier/Jellyfin.Plugin.SubtitleCat/main/Jellyfin.Plugin.SubtitleCat.zip",
-                                           "checksum":  "193e4ea4532c2658564408629515f84d",
-                                           "timestamp":  "2026-12-17T02:40:00Z"
-                                       }
-                                   ]
-                  }
-              ],
-    "Count":  1
-}
+[
+    {
+        "name":  "SubtitleCat",
+        "guid":  "ABE1E2B7-19E0-4479-BB6C-02AD31E04C3E",
+        "overview":  "Downloads subtitles from subtitlecat.com",
+        "description":  "Subtitle provider that searches subtitlecat.com and downloads .srt files. No configuration or API key required.",
+        "owner":  "dayDream17ateLier",
+        "category":  "Subtitles",
+        "versions":  [
+                         {
+                             "version":  "1.0.2.0",
+                             "changelog":  "Fix plugin info crash on the Plugins page; version bump.",
+                             "targetAbi":  "12.4.0.0",
+                             "sourceUrl":  "https://raw.githubusercontent.com/dayDream17ateLier/Jellyfin.Plugin.SubtitleCat/main/Jellyfin.Plugin.SubtitleCat.zip",
+                             "checksum":  "193e4ea4532c2658564408629515f84d",
+                             "timestamp":  "2026-12-17T02:40:00Z"
+                         }
+                     ]
+    }
+]
