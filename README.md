@@ -13,7 +13,7 @@ Jellyfin 12.x 外掛:係 [subtitlecat.com](https://www.subtitlecat.com) 搵字�
 
 > ⚠️ 注意:Jellyfin 12.x 係逐個**子資料夾**咁掃描 `plugins` 資料夾。DLL 必須放喺 `plugins\<外掛名>\` 入面,**唔好**直接放喺 `plugins` 底(直接放嘅話 Jellyfin 係搵唔到佅)。
 
-1. 解壓 `SubtitleCat-plugin-v1.0.1.zip`,你會見到一個 `SubtitleCat` 資料夾,入面有 `meta.json` 同 `Jellyfin.Plugin.SubtitleCat.dll`。
+1. 解壓 `SubtitleCat-plugin-v1.0.2.zip`,你會見到一個 `SubtitleCat` 資料夾,入面有 `meta.json` 同 `Jellyfin.Plugin.SubtitleCat.dll`。
 2. 搵你 Jellyfin container 映射咗去 `/config` 嘅嗰個宿主資料夾(入面有 `plugins`、`cache` 等資料夾嗰個)。
 3. 如果冇 `plugins` 資料夾,喺入面新建一個。
 4. 將成個 `SubtitleCat` 資料夾(連入面兩個檔案)搬入 `plugins` 資料夾,令路徑變成 `plugins\SubtitleCat\meta.json` 同 `plugins\SubtitleCat\Jellyfin.Plugin.SubtitleCat.dll`。
