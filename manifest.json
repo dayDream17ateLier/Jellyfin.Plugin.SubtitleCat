@@ -1,0 +1,20 @@
+[
+  {
+    "name": "SubtitleCat",
+    "guid": "ABE1E2B7-19E0-4479-BB6C-02AD31E04C3E",
+    "overview": "Downloads subtitles from subtitlecat.com",
+    "description": "Subtitle provider that searches subtitlecat.com and downloads .srt files. No configuration or API key required.",
+    "owner": "dayDream17ateLier",
+    "category": "Subtitles",
+    "versions": [
+      {
+        "version": "1.0.1.0",
+        "changelog": "Search subtitlecat.com, rank matches, download SRT files.",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/dayDream17ateLier/Jellyfin.Plugin.SubtitleCat/main/Jellyfin.Plugin.SubtitleCat.zip",
+        "checksum": "e428e13b476266a1d28dc94ca3a055b7",
+        "timestamp": "2026-12-16T23:59:00Z"
+      }
+    ]
+  }
+]
